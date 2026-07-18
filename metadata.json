@@ -1,0 +1,6 @@
+{
+  "name": "قبائل السودان",
+  "description": "دليل تفاعلي ومعرفي شامل حول القبائل والمجموعات السكانية في السودان، تاريخها، توزيعها الجغرافي، وعاداتها وتقاليدها العريقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

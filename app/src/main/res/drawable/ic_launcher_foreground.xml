@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="0" android:translateY="0">
+        <!-- Neck and Rim -->
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M48,34 L60,34 L58,44 L50,44 Z" />
+        <!-- Round Pot Body -->
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M54,44 C42,44 38,54 38,64 C38,74 45,78 54,78 C63,78 70,74 70,64 C70,54 66,44 54,44 Z" />
+        <!-- Base stand (Woven base Kajol) -->
+        <path
+            android:fillColor="#FFB300"
+            android:pathData="M46,78 L62,78 L64,83 L44,83 Z" />
+        <!-- Handle -->
+        <path
+            android:strokeColor="#FFD54F"
+            android:strokeWidth="3"
+            android:fillColor="#00000000"
+            android:pathData="M38,56 C32,56 32,46 44,46" />
+        <!-- Spout -->
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M68,54 L75,50 L70,60 Z" />
+        <!-- Tribal Pattern on Body -->
+        <path
+            android:fillColor="#8D3B25"
+            android:pathData="M42,64 L66,64 L64,68 L44,68 Z" />
+        <path
+            android:fillColor="#FFB300"
+            android:pathData="M54,48 L51,54 L57,54 Z M46,58 L43,62 L49,62 Z M62,58 L59,62 L65,62 Z" />
+        <!-- Rising Aroma/Steam Lines -->
+        <path
+            android:strokeColor="#FFE082"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M51,28 Q49,24 51,20 M54,30 Q53,24 55,18 M57,28 Q59,24 57,20" />
+    </group>
+</vector>
